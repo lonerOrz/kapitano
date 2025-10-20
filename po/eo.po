@@ -1,0 +1,359 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the kapitano package.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: kapitano\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-21 10:26+0000\n"
+"PO-Revision-Date: 2025-06-14 07:08+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"Language-Team: Esperanto <https://translate.codeberg.org/projects/kapitano/"
+"kapitano/eo/>\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
+
+#. config/ui_config.py
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:2
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
+#: src/messages/messages.py:30
+msgid "Kapitano"
+msgstr "Kapitano"
+
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:8
+msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
+#: src/messages/messages.py:31
+msgid "Stay safe from malware"
+msgstr "Evitu damaĝan programaron"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
+msgid "Your antivirus captain for detecting malware, viruses, and threats!"
+msgstr "Via fidinda kontraŭvirusa kapitano por detekti damaĝan programaron!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
+msgid ""
+"Scans files and folders for hidden dangers, spyware, and harmful software."
+msgstr ""
+"Skanas dosierojn kaj dosierujojn por kaŝitaj danĝeroj, spioniloj kaj damaĝa "
+"programaro."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
+msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
+msgstr ""
+"Detektas trojanojn, vermojn, malantaŭpordojn, reklamprogramojn kaj "
+"nedeziratajn programojn."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
+msgid "Logs every infection, alert, and suspicious finding on your system."
+msgstr "Registras ĉiun infekton, averton kaj suspektindan trovaĵon."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
+msgid ""
+"Updates virus definitions regularly—if you allow—to keep your system "
+"protected."
+msgstr ""
+"Ĝisdatigas virusajn difinojn — se vi permesas — por protekti vian sistemon."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
+msgid "Keeping your system safe and secure every day!"
+msgstr "Tenu vian sistemon sekura kaj fidinda ĉiutage!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:50
+msgid "View scan reports"
+msgstr "Vidu skanajn raportojn"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:54
+msgid "Scan files and folders"
+msgstr "Skanu dosierojn kaj dosierujojn"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:58
+msgid "Review suspicious finds"
+msgstr "Reviziu suspektindajn trovaĵojn"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
+msgid "No dangers spotted"
+msgstr "Neniu danĝero trovita"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:66
+msgid "Update malware definitions"
+msgstr "Ĝisdatigu damaĝprogramajn difinojn"
+
+#. Generic
+#: src/messages/messages.py:4
+msgid "Quit"
+msgstr "Eliru"
+
+#: src/messages/messages.py:5
+msgid "Preferences"
+msgstr "Agordoj"
+
+#: src/messages/messages.py:6
+msgid "About"
+msgstr "Pri"
+
+#: src/messages/messages.py:7
+msgid "Show Shortcuts"
+msgstr "Montru Klavkombinojn"
+
+#: src/messages/messages.py:8
+msgid "General"
+msgstr "Ĝeneralo"
+
+#: src/messages/messages.py:9
+msgid "Extended"
+msgstr ""
+
+#. config/preferences_config.py
+#: src/messages/messages.py:12
+#, fuzzy
+#| msgid "Scan files and folders"
+msgid "Scan folders and all their subfolders"
+msgstr "Skanu dosierojn kaj dosierujojn"
+
+#: src/messages/messages.py:13
+msgid "May increase scan time significantly"
+msgstr ""
+
+#: src/messages/messages.py:14
+msgid "Detect potentially unwanted applications"
+msgstr "Detektu eble nedeziratajn programojn"
+
+#: src/messages/messages.py:15
+msgid "Detect sensitive data"
+msgstr "Detektu sentemajn datumojn"
+
+#: src/messages/messages.py:17
+msgid "Social Security Numbers and credit card details"
+msgstr "Sociaj sekurecaj numeroj kaj kreditkartaj detaloj"
+
+#: src/messages/messages.py:19
+msgid "Detect files that behave suspiciously"
+msgstr ""
+
+#: src/messages/messages.py:20
+msgid "Delete logs automatically on exit"
+msgstr "Aŭtomate forigu ĉurnalojn ĉe eliro"
+
+#: src/messages/messages.py:21
+msgid "Update malware database at launch"
+msgstr "Ĝisdatigu damaĝprograman datumbazon dum lanĉo"
+
+#: src/messages/messages.py:22
+msgid "Additional Databases"
+msgstr ""
+
+#: src/messages/messages.py:24
+msgid ""
+"Extra malware signature sources to improve detection rate. May occasionally "
+"cause false alerts or impact performance."
+msgstr ""
+
+#: src/messages/messages.py:26
+msgid "May increase the risk of false positives"
+msgstr ""
+
+#: src/messages/messages.py:27
+msgid "Not available yet because it needs an account to work"
+msgstr ""
+
+#: src/messages/messages.py:32
+msgid "Community Contributors"
+msgstr "Komunumaj Kontribuantoj"
+
+#: src/messages/messages.py:33
+msgid "Main Menu"
+msgstr "Ĉefa Menuo"
+
+#: src/messages/messages.py:34
+msgid "Keyboard Shortcuts"
+msgstr "Klavkombinoj"
+
+#: src/messages/messages.py:35
+msgid "About Kapitano"
+msgstr "Pri Kapitano"
+
+#. utils/clamav.py
+#: src/messages/messages.py:38
+msgid "No files available for scanning."
+msgstr "Neniu dosiero disponeblas por skanado."
+
+#: src/messages/messages.py:39
+msgid "Unknown"
+msgstr "Nekonata"
+
+#. utils/process.py
+#: src/messages/messages.py:42
+msgid "Error"
+msgstr "Eraro"
+
+#: src/messages/messages.py:43
+msgid "No command provided."
+msgstr "Neniu komando donita."
+
+#: src/messages/messages.py:44
+msgid "This action is not permitted."
+msgstr "Ĉi tiu ago ne estas permesita."
+
+#: src/messages/messages.py:45
+msgid "The output is binary."
+msgstr "La eligo estas binara."
+
+#. utils/ui_helpers.py
+#: src/messages/messages.py:48
+msgid "Hostiles"
+msgstr "Malamikoj"
+
+#: src/messages/messages.py:49
+msgid "Report"
+msgstr "Raporto"
+
+#: src/messages/messages.py:50
+msgid "Date"
+msgstr "Dato"
+
+#: src/messages/messages.py:51
+msgid "Hostiles Detected"
+msgstr "Malamikoj Detektitaj"
+
+#: src/messages/messages.py:52
+msgid "Duration"
+msgstr "Daŭro"
+
+#: src/messages/messages.py:53
+msgid "Engine"
+msgstr "Motrilo"
+
+#. widgets/base/base_list_view.py
+#: src/messages/messages.py:56
+msgid "No items found"
+msgstr "Neniu eroj trovita"
+
+#: src/messages/messages.py:57
+msgid "There are no entries to show."
+msgstr "Estas neniuj eniroj por montri."
+
+#: src/messages/messages.py:58
+msgid "Delete"
+msgstr "Forigu"
+
+#. widgets/logbook/logbook.py
+#: src/messages/messages.py:61
+msgid "All Clear"
+msgstr "Ĉio Klara"
+
+#: src/messages/messages.py:62
+msgid "No hostiles logged during operation."
+msgstr "Neniu malamikoj registritaj dum la operacio."
+
+#: src/messages/messages.py:63
+#, python-brace-format
+msgid "{n} hostile(s)"
+msgstr "{n} malamiko(j)"
+
+#. widgets/radar/scan_result_page.py
+#: src/messages/messages.py:66
+msgid "Scan Another"
+msgstr "Skanu alian"
+
+#: src/messages/messages.py:67
+msgid "Identify Threat"
+msgstr "Identigu Minacon"
+
+#: src/messages/messages.py:68
+msgid "Recheck Readiness"
+msgstr "Rekontrolu Pretigon"
+
+#: src/messages/messages.py:69
+msgid "Condition Green"
+msgstr "Stato Verda"
+
+#: src/messages/messages.py:70
+msgid "All systems secure!"
+msgstr "Ĉiuj sistemoj sekuraj!"
+
+#: src/messages/messages.py:71
+msgid "Hostile Contact"
+msgstr "Malamika Kontakto"
+
+#: src/messages/messages.py:72
+msgid "Battle stations, prepare to engage!"
+msgstr "Batalpozicioj, preparu por engaĝiĝo!"
+
+#: src/messages/messages.py:73
+msgid "Mission Abort"
+msgstr "Misio Nuligita"
+
+#: src/messages/messages.py:74
+msgid "Red alert! Damage control teams, report!"
+msgstr "Ruĝa alarmo! Difektokontrolaj teamoj, raportu!"
+
+#: src/messages/messages.py:75
+msgid "Not Combat-Ready"
+msgstr "Ne Batalpreta"
+
+#: src/messages/messages.py:76
+msgid "Update malware definitions before scanning."
+msgstr "Ĝisdatigu damaĝprogramajn difinojn antaŭ skanado."
+
+#. widgets/radar/scan_target_selector.py
+#: src/messages/messages.py:79
+msgid "Awaiting Orders"
+msgstr "Atendas Ordojn"
+
+#: src/messages/messages.py:80
+msgid "Designate targets to initiate scan."
+msgstr "Difinu celojn por komenci skanon."
+
+#: src/messages/messages.py:81
+msgid "Select Files"
+msgstr "Elektu Dosierojn"
+
+#: src/messages/messages.py:82
+msgid "Select Folders"
+msgstr "Elektu Dosierujojn"
+
+#. widgets/update/update.py
+#: src/messages/messages.py:85
+msgid "Check for Updates"
+msgstr "Ĝisdatigu"
+
+#: src/messages/messages.py:86
+msgid "Logistics Failure"
+msgstr "Logistika Malsukceso"
+
+#: src/messages/messages.py:87
+msgid "Unable to refresh malware definitions!"
+msgstr "Ne eblas ĝisdatigi damaĝprogramajn definojn!"
+
+#. widgets/window.py
+#: src/messages/messages.py:90
+msgid "Radar"
+msgstr "Radaro"
+
+#: src/messages/messages.py:91
+msgid "Logbook"
+msgstr "Registro"
+
+#: src/messages/messages.py:92
+msgid "Update"
+msgstr "Ĝisdatigo"
+
+#~ msgid "Scan directories recursively"
+#~ msgstr "Skanu dosierujojn rekurse"
+
+#~ msgid "Enable heuristic alerting"
+#~ msgstr "Ebligu heuristikan avertadon"
+
+#~ msgid "GTK;"
+#~ msgstr "GTK;"
+
+#~ msgid "May no malware darken yer deck again! 🏴‍☠️"
+#~ msgstr "Neniu damaĝo plu mallumu vian ferdekon! 🏴‍☠️"

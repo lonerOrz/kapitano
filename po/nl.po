@@ -1,0 +1,393 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the kapitano package.
+# Vistaus <vistaus@noreply.codeberg.org>, 2025.
+# zynequ <zynequ@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: kapitano\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-21 10:26+0000\n"
+"PO-Revision-Date: 2025-06-14 07:08+0000\n"
+"Last-Translator: zynequ <zynequ@noreply.codeberg.org>\n"
+"Language-Team: Dutch <https://translate.codeberg.org/projects/kapitano/"
+"kapitano/nl/>\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.4\n"
+
+#. config/ui_config.py
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:2
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:7
+#: src/messages/messages.py:30
+msgid "Kapitano"
+msgstr "Kapitano"
+
+#: data/page.codeberg.zynequ.Kapitano.desktop.in:8
+msgid "GTK;GNOME;anti;virus;antivirus;clamav;kapitano;check;file;security;scan;"
+msgstr ""
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:8
+#: src/messages/messages.py:31
+msgid "Stay safe from malware"
+msgstr "Bescherm uzelf tegen malware"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:10
+msgid "Your antivirus captain for detecting malware, viruses, and threats!"
+msgstr ""
+"Jouw antiviruskapitein voor het opsporen van malware, virussen en "
+"bedreigingen!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:12
+msgid ""
+"Scans files and folders for hidden dangers, spyware, and harmful software."
+msgstr ""
+"Scant bestanden en mappen op verborgen gevaren, spyware en schadelijke "
+"software."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:13
+msgid "Detects trojans, worms, backdoors, adware, and unwanted programs."
+msgstr ""
+"Detecteert trojaanse paarden, wormen, backdoors, adware en ongewenste "
+"programma’s."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:14
+msgid "Logs every infection, alert, and suspicious finding on your system."
+msgstr "Logt elke infectie, waarschuwing en verdachte vondst op je systeem."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:15
+msgid ""
+"Updates virus definitions regularly—if you allow—to keep your system "
+"protected."
+msgstr ""
+"Werkt virusdefinities regelmatig bij — als je dat toestaat — om je systeem "
+"beschermd te houden."
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:17
+msgid "Keeping your system safe and secure every day!"
+msgstr "Houdt je systeem elke dag veilig en betrouwbaar!"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:50
+msgid "View scan reports"
+msgstr "Scanverslagen bekijken"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:54
+msgid "Scan files and folders"
+msgstr "Bestanden en mappen scannen"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:58
+msgid "Review suspicious finds"
+msgstr "Verdachte zaken beoordelen"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:62
+msgid "No dangers spotted"
+msgstr "De kust is veilig"
+
+#: data/page.codeberg.zynequ.Kapitano.metainfo.xml.in:66
+msgid "Update malware definitions"
+msgstr "Malwaredefinities bijwerken"
+
+#. Generic
+#: src/messages/messages.py:4
+msgid "Quit"
+msgstr "Afsluiten"
+
+#: src/messages/messages.py:5
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+#: src/messages/messages.py:6
+msgid "About"
+msgstr "Over"
+
+#: src/messages/messages.py:7
+msgid "Show Shortcuts"
+msgstr "Sneltoetsen tonen"
+
+#: src/messages/messages.py:8
+msgid "General"
+msgstr "Algemeen"
+
+#: src/messages/messages.py:9
+msgid "Extended"
+msgstr ""
+
+#. config/preferences_config.py
+#: src/messages/messages.py:12
+#, fuzzy
+#| msgid "Scan files and folders"
+msgid "Scan folders and all their subfolders"
+msgstr "Bestanden en mappen scannen"
+
+#: src/messages/messages.py:13
+msgid "May increase scan time significantly"
+msgstr ""
+
+#: src/messages/messages.py:14
+msgid "Detect potentially unwanted applications"
+msgstr "Zoeken naar mogelijk ongewenste toepassingen"
+
+#: src/messages/messages.py:15
+msgid "Detect sensitive data"
+msgstr "Zoeken naar privégegevens"
+
+#: src/messages/messages.py:17
+msgid "Social Security Numbers and credit card details"
+msgstr "Burgerservicenummers en creditcardinformatie"
+
+#: src/messages/messages.py:19
+msgid "Detect files that behave suspiciously"
+msgstr ""
+
+#: src/messages/messages.py:20
+msgid "Delete logs automatically on exit"
+msgstr "Logboek automatisch wissen na afsluiten"
+
+#: src/messages/messages.py:21
+msgid "Update malware database at launch"
+msgstr "Malwaredatabank bijwerken na opstarten"
+
+#: src/messages/messages.py:22
+msgid "Additional Databases"
+msgstr ""
+
+#: src/messages/messages.py:24
+msgid ""
+"Extra malware signature sources to improve detection rate. May occasionally "
+"cause false alerts or impact performance."
+msgstr ""
+
+#: src/messages/messages.py:26
+msgid "May increase the risk of false positives"
+msgstr ""
+
+#: src/messages/messages.py:27
+msgid "Not available yet because it needs an account to work"
+msgstr ""
+
+#: src/messages/messages.py:32
+msgid "Community Contributors"
+msgstr "Bijdragers"
+
+#: src/messages/messages.py:33
+msgid "Main Menu"
+msgstr "Hoofdmenu"
+
+#: src/messages/messages.py:34
+msgid "Keyboard Shortcuts"
+msgstr "Sneltoetsen"
+
+#: src/messages/messages.py:35
+msgid "About Kapitano"
+msgstr "Over Kapitano"
+
+#. utils/clamav.py
+#: src/messages/messages.py:38
+msgid "No files available for scanning."
+msgstr "Er zijn geen bestanden beschikbaar."
+
+#: src/messages/messages.py:39
+msgid "Unknown"
+msgstr "Onbekend"
+
+#. utils/process.py
+#: src/messages/messages.py:42
+msgid "Error"
+msgstr "Foutmelding"
+
+#: src/messages/messages.py:43
+msgid "No command provided."
+msgstr "Er is geen opdracht gegeven."
+
+#: src/messages/messages.py:44
+msgid "This action is not permitted."
+msgstr "U bent niet bevoegd om deze actie uit te voeren."
+
+#: src/messages/messages.py:45
+msgid "The output is binary."
+msgstr "De uitvoer is binair."
+
+#. utils/ui_helpers.py
+#: src/messages/messages.py:48
+msgid "Hostiles"
+msgstr "Schadelijke software"
+
+#: src/messages/messages.py:49
+msgid "Report"
+msgstr "Rapportage"
+
+#: src/messages/messages.py:50
+msgid "Date"
+msgstr "Datum"
+
+#: src/messages/messages.py:51
+msgid "Hostiles Detected"
+msgstr "Schadelijke software aangetroffen"
+
+#: src/messages/messages.py:52
+msgid "Duration"
+msgstr "Duur"
+
+#: src/messages/messages.py:53
+msgid "Engine"
+msgstr "Aandrijving"
+
+#. widgets/base/base_list_view.py
+#: src/messages/messages.py:56
+msgid "No items found"
+msgstr "Geen items beschikbaar"
+
+#: src/messages/messages.py:57
+msgid "There are no entries to show."
+msgstr "Er zijn geen items aangetroffen."
+
+#: src/messages/messages.py:58
+msgid "Delete"
+msgstr "Verwijderen"
+
+#. widgets/logbook/logbook.py
+#: src/messages/messages.py:61
+msgid "All Clear"
+msgstr "Alles wissen"
+
+#: src/messages/messages.py:62
+msgid "No hostiles logged during operation."
+msgstr "Er is geen schadelijke software aangetroffen."
+
+#: src/messages/messages.py:63
+#, python-brace-format
+msgid "{n} hostile(s)"
+msgstr "{n} schadelijk(e) programma('s)"
+
+#. widgets/radar/scan_result_page.py
+#: src/messages/messages.py:66
+msgid "Scan Another"
+msgstr "Nieuwe scan uitvoeren"
+
+#: src/messages/messages.py:67
+msgid "Identify Threat"
+msgstr "Schadelijke software identificeren"
+
+#: src/messages/messages.py:68
+msgid "Recheck Readiness"
+msgstr "Gereedheid opnieuw controleren"
+
+#: src/messages/messages.py:69
+msgid "Condition Green"
+msgstr "Gereed"
+
+#: src/messages/messages.py:70
+msgid "All systems secure!"
+msgstr "Alle systemen zijn veilig!"
+
+#: src/messages/messages.py:71
+msgid "Hostile Contact"
+msgstr "Schadelijke software vastgesteld"
+
+#: src/messages/messages.py:72
+msgid "Battle stations, prepare to engage!"
+msgstr "De butler zal ze eruit schoppen!"
+
+#: src/messages/messages.py:73
+msgid "Mission Abort"
+msgstr "Afgebroken"
+
+#: src/messages/messages.py:74
+msgid "Red alert! Damage control teams, report!"
+msgstr "Code rood: de schurken zijn door de beveiliging gekomen!"
+
+#: src/messages/messages.py:75
+msgid "Not Combat-Ready"
+msgstr "Niet-operationeel"
+
+#: src/messages/messages.py:76
+msgid "Update malware definitions before scanning."
+msgstr "Werk de definities bij alvorens een scan uit te voeren."
+
+#. widgets/radar/scan_target_selector.py
+#: src/messages/messages.py:79
+msgid "Awaiting Orders"
+msgstr "Wachten op opdracht"
+
+#: src/messages/messages.py:80
+msgid "Designate targets to initiate scan."
+msgstr "Geef aan welke doelen doorzocht moeten worden."
+
+#: src/messages/messages.py:81
+msgid "Select Files"
+msgstr "Bestanden kiezen"
+
+#: src/messages/messages.py:82
+msgid "Select Folders"
+msgstr "Mappen kiezen"
+
+#. widgets/update/update.py
+#: src/messages/messages.py:85
+msgid "Check for Updates"
+msgstr "Controleren op updates"
+
+#: src/messages/messages.py:86
+msgid "Logistics Failure"
+msgstr "Logistiek probleem"
+
+#: src/messages/messages.py:87
+msgid "Unable to refresh malware definitions!"
+msgstr "De definities kunnen niet worden bijgewerkt!"
+
+#. widgets/window.py
+#: src/messages/messages.py:90
+msgid "Radar"
+msgstr "Radar"
+
+#: src/messages/messages.py:91
+msgid "Logbook"
+msgstr "Logboek"
+
+#: src/messages/messages.py:92
+msgid "Update"
+msgstr "Bijwerken"
+
+#~ msgid "Scan directories recursively"
+#~ msgstr "Mappen recursief scannen"
+
+#~ msgid "Enable heuristic alerting"
+#~ msgstr "Patronen herkennen"
+
+#~ msgid "GTK;"
+#~ msgstr "GTK;"
+
+#~ msgid "May no malware darken yer deck again! 🏴‍☠️"
+#~ msgstr "Zeg vaarwel tegen schoften! 🏴‍☠️"
+
+#~ msgid "kapitano"
+#~ msgstr "kapitano"
+
+#~ msgid "Keep the summary shorter, between 10 and 35 characters"
+#~ msgstr "De samenvatting dient minimaal 10 en maximaal 35 tekens te bevatten"
+
+#~ msgid "No description"
+#~ msgstr "Geen beschrijving"
+
+#~ msgid "Developer name"
+#~ msgstr "Naam van ontwikkelaar"
+
+#~ msgid "A caption"
+#~ msgstr "Een bijschrift"
+
+#~ msgid "Let your study light the stars"
+#~ msgstr "Laat je studie de sterren doen oplichten"
+
+#~ msgid "Thanks to all community translators."
+#~ msgstr "Met dank aan alle vertalers."
+
+#~ msgid "Welcome to Tab 1"
+#~ msgstr "Welkom op tabblad 1"
+
+#~ msgid "Welcome to Tab 2"
+#~ msgstr "Welkom op tabblad 2"
+
+#~ msgid "Welcome to Tab 3"
+#~ msgstr "Welkom op tabblad 3"
